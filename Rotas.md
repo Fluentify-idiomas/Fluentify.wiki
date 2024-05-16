@@ -133,7 +133,7 @@ URL: HOST/user/<id_user>
 ***
 
 # Langs Page
-Rota exata: /user
+Rota exata: /langs
 
 > Entrada
 
@@ -160,4 +160,37 @@ Sem entrada apenas acesso a rota
   "list_langs": []
 }
 ```
+
+***
+
+# Lang Info Page
+Rota exata: /lang/<int:lang_id>/
+
+> Entrada
+
+```
+Um número inteiro na rota "/lang/<int:lang_id>/"
+```
+
+> Saída **Bem Sucedida**
+```
+{
+  "error": null,
+  "langs_info": {
+    "create": "Thu, 16 May 2024 01:26:28 GMT",
+    "description": "Descrição",
+    "id": 1,
+    "name": "english",
+    "update": "Thu, 16 May 2024 01:26:28 GMT"
+  }
+}
+```
+> Saída **Mal Sucedida**
+```
+{
+  "error": null,
+  "langs_info": {}
+}
+```
+
 
