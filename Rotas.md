@@ -132,7 +132,7 @@ URL: HOST/user/<id_user>
 
 ***
 
-## Langs Page
+# Langs Page
 Rota exata: /user
 
 > Entrada
