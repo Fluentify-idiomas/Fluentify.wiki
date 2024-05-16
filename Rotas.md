@@ -196,7 +196,7 @@ Um número inteiro na rota "/lang/<int:lang_id>/"
 ***
 
 # Modules
-Rota exata: /modules
+Rota exata: /modules/<int:lang_id>
 
 > Entrada
 
@@ -208,10 +208,19 @@ Sem entrada apenas acesso a rota
 ```
 {
   "error": null,
+  "lang_info": {
+    "description": "Descrição aqui",
+    "id": 1,
+    "name": "english"
+  },
   "module_list": [
     {
       "id": 1,
-      "name": "M\u00f3dulo 1"
+      "name": "Módulo 1"
+    },
+    {
+      "id": 2,
+      "name": "Módulo 2"
     }
   ]
 }
@@ -220,7 +229,8 @@ Sem entrada apenas acesso a rota
 ```
 {
   "error": ERRO,
-  "module_list": []
+  "lang_info": Null,
+  "module_list": Null
 }
 ```
 
