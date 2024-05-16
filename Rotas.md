@@ -234,6 +234,52 @@ Sem entrada apenas acesso a rota
 }
 ```
 
+***
+
+# Levels
+Rota exata: /levels/<int:modules_id>
+
+> Entrada
+
+```
+Sem entrada apenas acesso a rota
+```
+
+> Saída **Bem Sucedida**
+```
+{
+  "error": null,
+  "level_list": [
+    {
+      "id": 1,
+      "name": "iniciante"
+    },
+    {
+      "id": 2,
+      "name": "intermediário"
+    },
+    {
+      "id": 3,
+      "name": "Avançado"
+    }
+  ],
+  "module_info": {
+    "create": "Thu, 16 May 2024 01:28:43 GMT",
+    "description": null,
+    "id": 1,
+    "name": "Módulo 1",
+    "update": "Thu, 16 May 2024 01:30:56 GMT"
+  }
+}
+```
+> Saída **Mal Sucedida**
+```
+{
+  "error": ERRO,
+  "module_info": Null,
+  "level_list": Null
+}
+```
 
 
 
