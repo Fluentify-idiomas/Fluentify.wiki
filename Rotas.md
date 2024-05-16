@@ -103,3 +103,61 @@ URL: HOST/user/<id_user>
     'user_registration_date': user['user_registration_date']
 }
 ```
+
+
+## User Page
+Rota exata: /user/<id_user>
+**Precisa estar logado para acessar essa rota!**
+
+> Entrada
+
+```
+URL: HOST/user/<id_user>
+```
+
+> Saída
+```
+{
+    'name': user['name'],
+    'last_name': user['last_name'],
+    'email': user['email'],
+    'date_of_birthday': user['date_of_birthday'],
+    'gender': user['gender'],
+    'phone': user['phone'],
+    'address': user['address'],
+    'country': user['country'],
+    'user_registration_date': user['user_registration_date']
+}
+```
+
+***
+
+## Langs Page
+Rota exata: /user
+
+> Entrada
+
+```
+Sem entrada apenas acesso a rota
+```
+
+> Saída **Bem Sucedida**
+```
+{
+  "error": null,
+  "list_langs": [
+    {
+      "id": 1,
+      "name": "english"
+    }
+  ]
+}
+```
+> Saída **Mal Sucedida**
+```
+{
+  "error": null,
+  "list_langs": []
+}
+```
+
