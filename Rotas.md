@@ -104,32 +104,6 @@ URL: HOST/user/<id_user>
 }
 ```
 
-
-## User Page
-Rota exata: /user/<id_user>
-**Precisa estar logado para acessar essa rota!**
-
-> Entrada
-
-```
-URL: HOST/user/<id_user>
-```
-
-> Saída
-```
-{
-    'name': user['name'],
-    'last_name': user['last_name'],
-    'email': user['email'],
-    'date_of_birthday': user['date_of_birthday'],
-    'gender': user['gender'],
-    'phone': user['phone'],
-    'address': user['address'],
-    'country': user['country'],
-    'user_registration_date': user['user_registration_date']
-}
-```
-
 ***
 
 # Langs Page
@@ -158,38 +132,6 @@ Sem entrada apenas acesso a rota
 {
   "error": ERRO,
   "list_langs": []
-}
-```
-
-***
-
-# Lang Info Page
-Rota exata: /lang/<int:lang_id>/
-
-> Entrada
-
-```
-Um número inteiro na rota "/lang/<int:lang_id>/"
-```
-
-> Saída **Bem Sucedida**
-```
-{
-  "error": null,
-  "langs_info": {
-    "create": "Thu, 16 May 2024 01:26:28 GMT",
-    "description": "Descrição",
-    "id": 1,
-    "name": "english",
-    "update": "Thu, 16 May 2024 01:26:28 GMT"
-  }
-}
-```
-> Saída **Mal Sucedida**
-```
-{
-  "error": ERRO,
-  "langs_info": {}
 }
 ```
 
