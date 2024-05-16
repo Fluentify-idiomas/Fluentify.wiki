@@ -21,14 +21,16 @@ Caso a senha ou e-mail não sejam correspondentes!
 ```
 {
     "error": "Email ou senha invalidos, tente novamente!",
-    "login": False
+    "login": False,
+    "user_id": Null
 }
 ```
 Caso a rota for fora do método POST
 ```
 {
     "error": "Rota fora de POST",
-    "login":False
+    "login":False,
+    "user_id": Null
 }
 ```
 
