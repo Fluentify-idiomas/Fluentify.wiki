@@ -156,7 +156,7 @@ Sem entrada apenas acesso a rota
 > Saída **Mal Sucedida**
 ```
 {
-  "error": null,
+  "error": ERRO,
   "list_langs": []
 }
 ```
@@ -188,9 +188,42 @@ Um número inteiro na rota "/lang/<int:lang_id>/"
 > Saída **Mal Sucedida**
 ```
 {
-  "error": null,
+  "error": ERRO,
   "langs_info": {}
 }
 ```
+
+***
+
+# Modules
+Rota exata: /modules
+
+> Entrada
+
+```
+Sem entrada apenas acesso a rota
+```
+
+> Saída **Bem Sucedida**
+```
+{
+  "error": null,
+  "module_list": [
+    {
+      "id": 1,
+      "name": "M\u00f3dulo 1"
+    }
+  ]
+}
+```
+> Saída **Mal Sucedida**
+```
+{
+  "error": ERRO,
+  "module_list": []
+}
+```
+
+
 
 
