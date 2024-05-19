@@ -8,7 +8,7 @@ Welcome to the fluentify-flask-app wiki!
 ***
 
 
-> ## API Client
+> ## Client Side
 > * Igor Ribeiro Machado | [GitHub](https://github.com/IgorRibeiroMachado)
 
 
