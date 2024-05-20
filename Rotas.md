@@ -42,7 +42,6 @@ Caso a rota for fora do método POST
 
 ```
 <input type="text" id="fist_name" name="first_name" placeholder="Nome" maxlength="100" required>
-<input type="text" id="last_name" name="last_name" placeholder="Sobrenome" maxlength="100" required>
 input type="email" id="email" name="email" placeholder="name@example.com" maxlength="255" required>
 <input type="password"  id="password" name="password" placeholder="Senha" maxlength="255" required>
 ```
