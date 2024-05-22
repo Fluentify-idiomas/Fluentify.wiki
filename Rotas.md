@@ -265,4 +265,3 @@ Sem entrada, apenas acesso à rota
   "exercise_info": null
 }
 ```
-
