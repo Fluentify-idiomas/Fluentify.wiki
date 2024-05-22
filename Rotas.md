@@ -1,16 +1,16 @@
 # Login
 > Entrada: 
-```
+```html
 <input type="email" id="email" name="email" placeholder="name@example.com" maxlength="255" required>
 ```
-```
+```html
 <input type="password" id="password" name="password" placeholder="Senha" maxlength="255" required>
 ```
 
 > Saida
 
 Caso seja nem sucedido!
-```
+```json
 {
     "error": None,
     "login": True,
@@ -18,7 +18,7 @@ Caso seja nem sucedido!
 }
 ```
 Caso a senha ou e-mail não sejam correspondentes!
-```
+```json
 {
     "error": "Email ou senha invalidos, tente novamente!",
     "login": False,
@@ -26,7 +26,7 @@ Caso a senha ou e-mail não sejam correspondentes!
 }
 ```
 Caso a rota for fora do método POST
-```
+```json
 {
     "error": "Rota fora de POST",
     "login":False,
@@ -40,7 +40,7 @@ Caso a rota for fora do método POST
 
 > Entrada
 
-```
+```html
 <input type="text" id="fist_name" name="first_name" placeholder="Nome" maxlength="100" required>
 input type="email" id="email" name="email" placeholder="name@example.com" maxlength="255" required>
 <input type="password"  id="password" name="password" placeholder="Senha" maxlength="255" required>
@@ -48,7 +48,7 @@ input type="email" id="email" name="email" placeholder="name@example.com" maxlen
 > Saida
 
 Caso a criação de conta seja bem sucedida!
-```
+```json
 {
     "error": None,
     "is_exist": False,
@@ -57,7 +57,7 @@ Caso a criação de conta seja bem sucedida!
 ```
 
 Caso já possua as credenciais cadastradas!
-```
+```json
 {
     "error": "Essas credenciais já estão cadastradas!",
     "is_exist": True,
@@ -66,7 +66,7 @@ Caso já possua as credenciais cadastradas!
 ```
 
 Caso a rota for fora do método POST
-```
+```json
 {
     "error": "Rota fora de POST",
     "is_exist": True,
@@ -89,7 +89,7 @@ URL: HOST/user/<id_user>
 ```
 
 > Saída
-```
+```python
 {
     'name': user['name'],
     'last_name': user['last_name'],
@@ -115,7 +115,7 @@ Sem entrada apenas acesso a rota
 ```
 
 > Saída **Bem Sucedida**
-```
+```json
 {
   "error": null,
   "list_langs": [
@@ -127,7 +127,7 @@ Sem entrada apenas acesso a rota
 }
 ```
 > Saída **Mal Sucedida**
-```
+```json
 {
   "error": ERRO,
   "list_langs": []
@@ -146,7 +146,7 @@ Sem entrada apenas acesso a rota
 ```
 
 > Saída **Bem Sucedida**
-```
+```json
 {
   "error": null,
   "lang_list": [
@@ -173,7 +173,7 @@ Sem entrada apenas acesso a rota
 }
 ```
 > Saída **Mal Sucedida**
-```
+```json
 {
   "error": ERRO,
   "lang_info": Null,
@@ -194,7 +194,7 @@ Sem entrada apenas acesso a rota
 ```
 
 > Saída **Bem Sucedida**
-```
+```json
 {
   "error": null,
   "exercises_list": [
@@ -221,7 +221,7 @@ Sem entrada apenas acesso a rota
 }
 ```
 > Saída **Mal Sucedida**
-```
+```json
 {
   "error": ERRO,
   "exercises_list": [],
@@ -229,4 +229,40 @@ Sem entrada apenas acesso a rota
 }
 ```
 
+***
+
+# Exercise Info
+Rota exata: `/exercise/<int:exercise_id>`
+
+**Entrada:**  
+Sem entrada, apenas acesso à rota
+
+**Saída Bem Sucedida:**
+```json
+{
+  "error": null,
+  "exercise_info": {
+    "correct_option": 2,
+    "created_at": "Wed, 22 May 2024 01:08:38 GMT",
+    "description": "Determine if it is TRUE or FALSE (Determine se é verdadeiro ou falso)\r\n\r\n[ 1 ] Rome is in Greece.\r\n[ 2 ] Italy is in Europe.\r\n[ 3 ] Egypt is in Africa.\r\n[ 4 ] The United Kingdom is in Asia.\r\n[ 5 ] Spain is in Europe.\r\n",
+    "id": 1,
+    "module_id": 1,
+    "name": "Questão 1",
+    "option1": "1 = False | 2 = False | 3 = False | 4 = True | 5 = True",
+    "option2": "1 = False | 2 = True | 3 = True | 4 = False | 5 = True",
+    "option3": "1 = False | 2 = True | 3 = True | 4 = False | 5 = False",
+    "option4": "1 = True | 2 = True | 3 = True | 4 = True | 5 = True",
+    "text_id": 1,
+    "type": "text_enunce",
+    "updated_at": "Wed, 22 May 2024 01:08:38 GMT"
+  }
+}
+```
+> Saída **Mal Sucedida**
+```json
+{
+  "error": ERRO,
+  "exercise_info": null
+}
+```
 
