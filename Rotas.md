@@ -12,7 +12,7 @@
 Caso seja nem sucedido!
 ```json
 {
-    "error": None,
+    "error": null,
     "login": True,
     "user_id": USER_ID
 }
@@ -21,16 +21,16 @@ Caso a senha ou e-mail não sejam correspondentes!
 ```json
 {
     "error": "Email ou senha invalidos, tente novamente!",
-    "login": False,
-    "user_id": Null
+    "login": false,
+    "user_id": null
 }
 ```
 Caso a rota for fora do método POST
 ```json
 {
     "error": "Rota fora de POST",
-    "login":False,
-    "user_id": Null
+    "login": false,
+    "user_id": null
 }
 ```
 
@@ -50,9 +50,9 @@ input type="email" id="email" name="email" placeholder="name@example.com" maxlen
 Caso a criação de conta seja bem sucedida!
 ```json
 {
-    "error": None,
-    "is_exist": False,
-    "add_registered": True
+    "error": null,
+    "is_exist": false,
+    "add_registered": true
 }
 ```
 
@@ -60,8 +60,8 @@ Caso já possua as credenciais cadastradas!
 ```json
 {
     "error": "Essas credenciais já estão cadastradas!",
-    "is_exist": True,
-    "add_registered": False
+    "is_exist": true,
+    "add_registered": false
 }
 ```
 
@@ -69,8 +69,8 @@ Caso a rota for fora do método POST
 ```json
 {
     "error": "Rota fora de POST",
-    "is_exist": True,
-    "add_registered": False
+    "is_exist": true,
+    "add_registered": false
 }
 ```
 
@@ -176,8 +176,8 @@ Sem entrada apenas acesso a rota
 ```json
 {
   "error": ERRO,
-  "lang_info": Null,
-  "level_list": Null
+  "lang_info": null,
+  "level_list": null
 }
 ```
 
