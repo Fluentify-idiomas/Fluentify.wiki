@@ -136,49 +136,8 @@ Sem entrada apenas acesso a rota
 
 ***
 
-# Modules
-Rota exata: /modules/<int:lang_id>
-
-> Entrada
-
-```
-Sem entrada apenas acesso a rota
-```
-
-> Saída **Bem Sucedida**
-```
-{
-  "error": null,
-  "lang_info": {
-    "description": "Descrição aqui",
-    "id": 1,
-    "name": "english"
-  },
-  "module_list": [
-    {
-      "id": 1,
-      "name": "Módulo 1"
-    },
-    {
-      "id": 2,
-      "name": "Módulo 2"
-    }
-  ]
-}
-```
-> Saída **Mal Sucedida**
-```
-{
-  "error": ERRO,
-  "lang_info": Null,
-  "module_list": Null
-}
-```
-
-***
-
 # Levels
-Rota exata: /levels/<int:modules_id>
+Rota exata: /levels/<int:lang_id>
 
 > Entrada
 
@@ -190,7 +149,7 @@ Sem entrada apenas acesso a rota
 ```
 {
   "error": null,
-  "level_list": [
+  "lang_list": [
     {
       "id": 1,
       "name": "iniciante"
@@ -204,11 +163,11 @@ Sem entrada apenas acesso a rota
       "name": "Avançado"
     }
   ],
-  "module_info": {
+  "lang_info": {
     "create": "Thu, 16 May 2024 01:28:43 GMT",
     "description": null,
     "id": 1,
-    "name": "Módulo 1",
+    "name": "English",
     "update": "Thu, 16 May 2024 01:30:56 GMT"
   }
 }
@@ -217,10 +176,57 @@ Sem entrada apenas acesso a rota
 ```
 {
   "error": ERRO,
-  "module_info": Null,
+  "lang_info": Null,
   "level_list": Null
 }
 ```
 
+
+***
+
+# Exercies List
+Rota exata: /exercises/<int:module_id>
+
+> Entrada
+
+```
+Sem entrada apenas acesso a rota
+```
+
+> Saída **Bem Sucedida**
+```
+{
+  "error": null,
+  "exercises_list": [
+    {
+      "description": "DDESCRIÇÃO",
+      "id": 1,
+      "name": "Questão 1",
+      "type": "text_enunce"
+    },
+    {
+      "description": "DESCRIÇÃO",
+      "id": 2,
+      "name": "Questão 2",
+      "type": "text_enunce"
+    }
+  ],
+  "module_info": {
+    "create": "Mon, 20 May 2024 16:36:37 GMT",
+    "description": "Descrição",
+    "id": 1,
+    "name": "1",
+    "update": "Mon, 20 May 2024 16:37:30 GMT"
+  }
+}
+```
+> Saída **Mal Sucedida**
+```
+{
+  "error": ERRO,
+  "exercises_list": [],
+  "module_info": {}
+}
+```
 
 
