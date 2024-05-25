@@ -9,7 +9,7 @@
 
 > Saida
 
-Caso seja nem sucedido!
+Caso seja bem sucedido!
 ```json
 {
     "lang": 0,
@@ -23,11 +23,22 @@ Caso seja nem sucedido!
     ]
 }
 ```
-Caso a senha ou e-mail não sejam correspondentes!
+Caso não sejam correspondentes!
 ```json
-{}
+{
+	"erro": null,
+	"request_success": true,
+	"saves": {
+		"lang": 0,
+		"saves": []
+	}
+}
 ```
 Caso a rota for fora do método POST
 ```json
-{}
+{
+    "error": "Rota fora de POST",
+    "request_success": false,
+    "saves": null
+}
 ```
