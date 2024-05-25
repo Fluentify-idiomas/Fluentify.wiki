@@ -184,8 +184,8 @@ Sem entrada apenas acesso a rota
 
 ***
 
-# Exercies List
-Rota exata: /exercises/<int:module_id>
+# Module List
+Rota exata: /modules/<int:level_id>
 
 > Entrada
 
@@ -197,35 +197,54 @@ Sem entrada apenas acesso a rota
 ```json
 {
   "error": null,
-  "exercises_list": [
-    {
-      "description": "DDESCRIÇÃO",
-      "id": 1,
-      "name": "Questão 1",
-      "type": "text_enunce"
-    },
-    {
-      "description": "DESCRIÇÃO",
-      "id": 2,
-      "name": "Questão 2",
-      "type": "text_enunce"
-    }
-  ],
-  "module_info": {
-    "create": "Mon, 20 May 2024 16:36:37 GMT",
+  "lang_info": {
+    "create": "Mon, 20 May 2024 16:34:58 GMT",
     "description": "Descrição",
     "id": 1,
-    "name": "1",
-    "update": "Mon, 20 May 2024 16:37:30 GMT"
-  }
+    "name": "Iniciante",
+    "required_level": null,
+    "update": "Mon, 20 May 2024 16:34:58 GMT"
+  },
+  "module_list": [
+    {
+      "id": 1,
+      "name": "Módulo 1",
+      "required_module": null
+    },
+    {
+      "id": 2,
+      "name": "Módulo 2",
+      "required_module": 1
+    },
+    {
+      "id": 3,
+      "name": "Módulo 3",
+      "required_module": 2
+    },
+    {
+      "id": 4,
+      "name": "Módulo 4",
+      "required_module": 3
+    },
+    {
+      "id": 5,
+      "name": "Módulo 5",
+      "required_module": 4
+    },
+    {
+      "id": 6,
+      "name": "Módulo 6",
+      "required_module": 5
+    }
+  ]
 }
 ```
 > Saída **Mal Sucedida**
 ```json
 {
-  "error": ERRO,
-  "exercises_list": [],
-  "module_info": {}
+  "error": null,
+  "lang_info": {},
+  "module_list": []
 }
 ```
 
@@ -241,27 +260,37 @@ Sem entrada, apenas acesso à rota
 ```json
 {
   "error": null,
-  "exercise_info": {
-    "correct_option": 2,
-    "created_at": "Wed, 22 May 2024 01:08:38 GMT",
-    "description": "Determine if it is TRUE or FALSE (Determine se é verdadeiro ou falso)\r\n\r\n[ 1 ] Rome is in Greece.\r\n[ 2 ] Italy is in Europe.\r\n[ 3 ] Egypt is in Africa.\r\n[ 4 ] The United Kingdom is in Asia.\r\n[ 5 ] Spain is in Europe.\r\n",
+  "exercises_list": [
+    {
+      "description": "Determine if it is TRUE or FALSE (Determine se é verdadeiro ou falso)\r\n\r\n[ 1 ] Rome is in Greece.\r\n[ 2 ] Italy is in Europe.\r\n[ 3 ] Egypt is in Africa.\r\n[ 4 ] The United Kingdom is in Asia.\r\n[ 5 ] Spain is in Europe.\r\n",
+      "id": 1,
+      "name": "Questão 1",
+      "required_exercise": null,
+      "type": "text_enunce"
+    },
+    {
+      "description": "Complete the sentences with the correct words (complete as sentenças com as palavras corretas)\r\n\r\nA) Greece is also in ____.\r\nB) Egypt is in ____.\r\nC) Syria and Arabia are in ____.\r\nD) Germany and Britain are in ____.",
+      "id": 2,
+      "name": "Questão 2",
+      "required_exercise": 1,
+      "type": "text_enunce"
+    }
+  ],
+  "module_info": {
+    "create": "Mon, 20 May 2024 16:36:37 GMT",
+    "description": "Descrição",
     "id": 1,
-    "module_id": 1,
-    "name": "Questão 1",
-    "option1": "1 = False | 2 = False | 3 = False | 4 = True | 5 = True",
-    "option2": "1 = False | 2 = True | 3 = True | 4 = False | 5 = True",
-    "option3": "1 = False | 2 = True | 3 = True | 4 = False | 5 = False",
-    "option4": "1 = True | 2 = True | 3 = True | 4 = True | 5 = True",
-    "text_id": 1,
-    "type": "text_enunce",
-    "updated_at": "Wed, 22 May 2024 01:08:38 GMT"
+    "name": "Módulo 1",
+    "required_module": null,
+    "update": "Fri, 24 May 2024 22:25:40 GMT"
   }
 }
 ```
 > Saída **Mal Sucedida**
 ```json
 {
-  "error": ERRO,
-  "exercise_info": null
+  "error": null,
+  "exercises_list": [],
+  "module_info": {}
 }
 ```
