@@ -25,17 +25,9 @@ Caso seja nem sucedido!
 ```
 Caso a senha ou e-mail não sejam correspondentes!
 ```json
-{
-    "error": "Email ou senha invalidos, tente novamente!",
-    "login": false,
-    "user_id": null
-}
+{}
 ```
 Caso a rota for fora do método POST
 ```json
-{
-    "error": "Rota fora de POST",
-    "login": false,
-    "user_id": null
-}
+{}
 ```
